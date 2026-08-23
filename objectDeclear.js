@@ -16,12 +16,3 @@ console.log(pencil);
 // structure-3
 const rubber = Object.create({ friend: "Girl", status: "unmarried" });
 console.log(rubber);
-
-// structure-4
-
-const info = {
-  friend: "Girl",
-};
-
-const rubberx = Object.create(info);
-console.log(rubberx.friend);
